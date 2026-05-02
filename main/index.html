@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Text Paraphraser</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>AI Text Paraphraser</h1>
+    <p>Rewrite text in 3 styles (formal, casual, simple) using synonym substitution.</p>
+  </header>
+  <div class="card">
+    <label>Text</label>
+    <textarea id="text" placeholder="paste text to paraphrase"></textarea>
+    <button class="btn btn-primary" id="go">Paraphrase</button>
+  </div>
+  <div class="card"><h2>Formal</h2><div class="output" id="formal">â€”</div></div>
+  <div class="card"><h2>Casual</h2><div class="output" id="casual">â€”</div></div>
+  <div class="card"><h2>Simple</h2><div class="output" id="simple">â€”</div></div>
+  <footer>Runs entirely in your browser. Nothing is sent anywhere.</footer>
+</div>
+<div class="toast" id="toast">Copied!</div>
+<script src="script.js"></script>
+</body>
+</html>
